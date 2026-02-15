@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Para Mi Niña Aylee ❤️ | Con Todo Mi Amor</title>
+    <link rel="icon" type="image/x-icon" href="Love_files/icon.png">
+    <meta name="language" content="es-ES">
+    <meta name="title" content="title">
+    <link type="text/css" rel="stylesheet" href="./Love_files/default.css">
+    <script type="text/javascript" src="./Love_files/jquery.min.js"></script>
+    <script type="text/javascript" src="./Love_files/jscex.min.js"></script>
+    <script type="text/javascript" src="./Love_files/jscex-parser.js"></script>
+    <script type="text/javascript" src="./Love_files/jscex-jit.js"></script>
+    <script type="text/javascript" src="./Love_files/jscex-builderbase.min.js"></script>
+    <script type="text/javascript" src="./Love_files/jscex-async.min.js"></script>
+    <script type="text/javascript" src="./Love_files/jscex-async-powerpack.min.js"></script>
+    <script type="text/javascript" src="./Love_files/functions.js" charset="utf-8"></script>
+    <script type="text/javascript" src="./Love_files/love.js" charset="utf-8"></script>
+</head>
+
+ <!-- 
+
+Contáctame:
+
+    * Invitame un café
+ https://buymeacoffee.com/alexx.dev
+
+    * Portafolio Web
+ https://alexxdev.vercel.app
+
+    * Sigueme en tiktok
+ https://www.tiktok.com/@alexx.dev?is_from_webapp=1&sender_device=pc 
+ 
+    *Canal de WhatsApp
+ https://whatsapp.com/channel/0029VazQEXq90x2vIdNkrH1p
+
+ 
+ WhatsApp: +52 1 55 6628 1018
+
+-->
+
+<body>
+    <!-- Reproductor de música -->
+    <audio id="bgMusic" autoplay loop>
+        <source src="Love_files/musica.mp3" type="audio/mpeg">
+    </audio>
+    
+    <!-- Control de música flotante -->
+    <div id="music-control" onclick="toggleMusic()">
+        <span id="music-icon">🎵</span>
+    </div>
+
+    <div id="main">
+        <div id="error" style="display: none !important;">
+            Tu navegador que estás usando no es compatible con el contenido que se va a mostrar. 
+            Por favor, usa Google (<a href="http://www.google.cn/chrome/intl/zh-CN/landing_chrome.html?hl=zh-CN&brand=CHMI">Chrome</a>) 
+            o Firefox (<a href="http://firefox.com.cn/download/">Firefox</a>)~
+        </div>
+
+        <div id="wrap">
+            <div id="text">
+                <div id="code">
+                    <span class="say">Para Mi Niña Aylee ❤️</span><br>
+                    <span class="say">Contigo encontré mi lugar favorito en el mundo. Cada día a tu lado es un regalo que atesoro.</span><br>
+                    <span class="say">Eres mi hogar, mi paz y mi felicidad. Eres todo lo que alguna vez soñé y mucho más de lo que imaginé.</span>
+                </div>
+            </div>
+            <div id="clock-box">
+                <a>Mi amor</a>
+                <a>por ti</a> comenzó hace...
+                <div id="clock"></div>
+            </div>
+
+            <canvas id="canvas" width="1100" height="680"></canvas>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    
+    <script>
+        // Control de música
+        function toggleMusic() {
+            var music = document.getElementById('bgMusic');
+            var icon = document.getElementById('music-icon');
+            if (music.paused) {
+                music.play();
+                icon.textContent = '🎵';
+            } else {
+                music.pause();
+                icon.textContent = '🔇';
+            }
+        }
+        
+        // Intentar reproducir la música automáticamente
+        window.addEventListener('load', function() {
+            var music = document.getElementById('bgMusic');
+            music.volume = 0.3; // Volumen al 30%
+            music.play().catch(function(error) {
+                console.log('Autoplay bloqueado. Click para reproducir.');
+            });
+        });
+    </script>
+
+</body>
+
+ <!-- 
+
+Contáctame:
+
+    * Invitame un café
+ https://buymeacoffee.com/alexx.dev
+
+    * Portafolio Web
+ https://alexxdev.vercel.app
+
+    * Sigueme en tiktok
+ https://www.tiktok.com/@alexx.dev?is_from_webapp=1&sender_device=pc 
+ 
+    *Canal de WhatsApp
+ https://whatsapp.com/channel/0029VazQEXq90x2vIdNkrH1p
+
+ 
+ WhatsApp: +52 1 55 6628 1018
+
+-->
+</html>

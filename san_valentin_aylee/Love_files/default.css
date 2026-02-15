@@ -1,0 +1,118 @@
+body {
+	margin: 0;
+	padding: 0;
+	background: linear-gradient(135deg, #FFE5E5 0%, #FFD6D6 50%, #FFC7C7 100%);
+	font-size: 20px;
+	font-family: '微软雅黑', '宋体', sans-serif;
+	color: #5C4033;
+	overflow: auto
+}
+
+a {
+	color: #5C4033;
+	font-size: 14px;
+}
+
+#main {
+	width: 100%;
+}
+
+#wrap {
+	position: relative;
+	margin: 0 auto;
+	width: 1100px;
+	height: 680px;
+	margin-top: 100px;
+}
+
+#text {
+	width: 400px;
+	height: 400px;
+	left: 60px;
+	top: 80px;
+	position: absolute;
+}
+
+#code {
+	display: none;
+	font-size: 30px;
+	line-height: 1.8;
+	text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+#clock-box {
+	position: absolute;
+	left: 60px;
+	top: 570px;
+	font-size: 28px;
+	display: none;
+}
+
+#clock-box a {
+	font-size: 30px;
+	text-decoration: none;
+}
+
+#clock {
+	margin-left: 5px;
+}
+
+#clock .digit {
+	font-size: 40px;
+	color: #D91656;
+	font-weight: bold;
+	text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+}
+
+#canvas {
+	margin: 0 auto;
+	width: 1100px;
+	height: 680px;
+}
+
+#error {
+	margin: 0 auto;
+	text-align: center;
+	margin-top: 60px;
+	display: none !important;
+}
+
+.hand {
+	cursor: pointer;
+}
+
+.say {
+	margin-left: 5px;
+}
+
+.space {
+	margin-right: 150px;
+}
+
+/* Control de música flotante */
+#music-control {
+	position: fixed;
+	bottom: 30px;
+	right: 30px;
+	width: 60px;
+	height: 60px;
+	background: linear-gradient(135deg, #ff6b9d, #c44569);
+	border-radius: 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	cursor: pointer;
+	box-shadow: 0 4px 15px rgba(255, 107, 157, 0.4);
+	transition: all 0.3s ease;
+	z-index: 9999;
+}
+
+#music-control:hover {
+	transform: scale(1.1);
+	box-shadow: 0 6px 20px rgba(255, 107, 157, 0.6);
+}
+
+#music-icon {
+	font-size: 28px;
+	user-select: none;
+}
